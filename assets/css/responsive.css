@@ -5,7 +5,23 @@
     flex-direction: column;
     gap: 36px;
   }
+.navbar-collapse {
+    background: #0F172A;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-top: 10px;
+    border: 1px solid #334155;
+  }
+.navbar-nav {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 10px;
+  }
 
+  #mainNav .nav-link {
+    padding: 10px 0 !important; 
+  }
+  
   .about-img-wrap {
     flex: none;
     width: 220px;

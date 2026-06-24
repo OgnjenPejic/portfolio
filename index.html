@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ognjen Pejić – Web Developer & Student portfolio. HTML, CSS, Bootstrap, C#, Java, Python." />
+  <title>Ognjen Pejić | Portfolio</title>
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+
+ 
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <nav id="mainNav" class="navbar navbar-expand-lg">
+    <div class="container">
+
+      
+      <a class="navbar-brand" href="#hero">
+        Ognjen<span>.</span>
+      </a>
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#navMenu"
+        aria-controls="navMenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Početna</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">O meni</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Edukacija</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Veštine</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projekti</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontakt</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+
+
+  <section id="hero">
+    <div class="container" style="position:relative; z-index:1;">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+
+          <p class="hero-eyebrow">
+            <i class="bi bi-terminal-fill me-2"></i>Dostupan za projekte &amp; saradnju
+          </p>
+
+          <h1 class="hero-name">
+            Ognjen<br><span class="highlight">Pejić</span>
+          </h1>
+
+          <p class="hero-title">
+            <strong>Web Developer</strong> &amp; Student ICT College-a —
+            gradim moderne, responzivne web aplikacije.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn-primary-custom">
+              <i class="bi bi-grid-3x3-gap me-2"></i>Moji projekti
+            </a>
+            <a href="#contact" class="btn-outline-custom">
+              <i class="bi bi-send me-2"></i>Kontaktiraj me
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">7<span>+</span></span>
+              <span class="stat-label">Tehnologija</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">4<span>+</span></span>
+              <span class="stat-label">Projekata</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">2<span>y</span></span>
+              <span class="stat-label">Iskustva u kodu</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="about">
+    <div class="container">
+      <div class="about-wrapper">
+
+        <div class="about-img-wrap">
+          <img src="assets/img/image.png" alt="slika">
+        </div>
+
+        <div class="about-content">
+          <span class="section-label">O meni</span>
+          <h2 class="section-title">Kreiran da gradi stvari<br>na webu.</h2>
+          <div class="divider"></div>
+
+          <p>
+            Zdravo! Ja sam <strong>Ognjen Pejić</strong>, student prve
+            godine ICT College-a u Beogradu, smer Informacione tehnologije. Strast prema
+            programiranju i web razvoju nosim od srednje škole, gde sam postavio temelje.
+          </p>
+          <p>
+            Uživam u izgradnji čistih, efikasnih i vizuelno privlačnih web rešenja.
+            Uvek tražim nove izazove i prilike da naučim nešto novo — bilo to novi
+            programski jezik, framework ili dizajn princip.
+          </p>
+          <p>
+            Kada ne kodujem, zanimaju me arhitektura softvera, open-source projekti
+            i sve što se tiče modernog web razvoja.
+          </p>
+
+          <div class="about-tags">
+            <span class="tag"><i class="bi bi-geo-alt me-1"></i>Beograd, Srbija</span>
+            <span class="tag"><i class="bi bi-mortarboard me-1"></i>ICT College</span>
+            <span class="tag"><i class="bi bi-code-slash me-1"></i>Web Developer</span>
+            <span class="tag"><i class="bi bi-lightning me-1"></i>Brzo učim</span>
+          </div>
+
+          <div class="social-row" style="margin-top:28px;">
+            <a href="#" class="social-btn" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+           
+            <a href="#" class="social-btn" aria-label="Email">
+              <i class="bi bi-envelope-fill"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="education">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">Edukacija</span>
+        <h2 class="section-title">Obrazovanje &amp; Kursevi</h2>
+        <p class="section-subtitle mx-auto">
+          Formalno obrazovanje i praktično usavršavanje koje su oblikovale moj tehnički profil.
+        </p>
+      </div>
+
+      <div class="education-grid">
+
+        <div class="edu-card">
+          <div class="edu-icon">🏫</div>
+          <p class="edu-type">Srednja škola</p>
+          <h3 class="edu-name">Tehnička škola Obrenovac</h3>
+          <p class="edu-detail">Elektrotehničar računara</p>
+          <p class="edu-detail" style="font-size:0.8rem;  margin-top:8px;">
+            Osnove programiranja, elektronike i računarskih sistema. Maturirao sa odličnim uspehom.
+          </p>
+          <span class="edu-period">
+            <span class="period-dot"></span>2021 – 2025
+          </span>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon">🎓</div>
+          <p class="edu-type">Visoka škola</p>
+          <h3 class="edu-name">ICT College Beograd</h3>
+          <p class="edu-detail">Informacione tehnologije</p>
+          <p class="edu-detail" style="font-size:0.8rem;  margin-top:8px;">
+            Web dizajn, baze podataka, softverski inženjering i moderne razvojne prakse.
+          </p>
+          <span class="edu-period active">
+            <span class="period-dot"></span>2025 – danas
+          </span>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon">💻</div>
+          <p class="edu-type">Online kurs</p>
+          <h3 class="edu-name">Web Development Bootcamp</h3>
+          <p class="edu-detail">HTML, CSS, JavaScript</p>
+          <p class="edu-detail" style="font-size:0.8rem;  margin-top:8px;">
+            Kompletna osnova front-end razvoja: semantički HTML, CSS Flexbox, Grid i Bootstrap.
+          </p>
+          <span class="edu-period">
+            <span class="period-dot"></span>2024
+          </span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+ 
+  <section id="skills">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">Veštine</span>
+        <h2 class="section-title">Tehnologije koje koristim</h2>
+        <p class="section-subtitle mx-auto">
+          Skup alata i tehnologija sa kojima aktivno radim i razvijam projekte.
+        </p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <span class="skill-icon">🌐</span>
+          <p class="skill-name">HTML5</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" style="width:88%"></div>
+          </div>
+          <p class="skill-level">Napredno</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">🎨</span>
+          <p class="skill-name">CSS3</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" style="width:82%"></div>
+          </div>
+          <p class="skill-level">Napredno</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">⚡</span>
+          <p class="skill-name">Bootstrap</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" style="width:78%"></div>
+          </div>
+          <p class="skill-level">Napredno</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">🔷</span>
+          <p class="skill-name">C#</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" style="width:65%"></div>
+          </div>
+          <p class="skill-level">Srednje</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">⚙️</span>
+          <p class="skill-name">C</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" style="width:58%"></div>
+          </div>
+          <p class="skill-level">Osnovno</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">☕</span>
+          <p class="skill-name">Java</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" style="width:60%"></div>
+          </div>
+          <p class="skill-level">Osnovno</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">🐍</span>
+          <p class="skill-name">Python</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" style="width:68%"></div>
+          </div>
+          <p class="skill-level">Srednje</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">🛠️</span>
+          <p class="skill-name">Git &amp; GitHub</p>
+          <div class="skill-bar">
+            <div class="skill-bar-fill" style="width:72%"></div>
+          </div>
+          <p class="skill-level">Srednje</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+ 
+  <section id="projects">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">Projekti</span>
+        <h2 class="section-title">Odabrani radovi</h2>
+        <p class="section-subtitle mx-auto">
+          Projekti na kojima sam radio tokom školovanja i slobodnog vremena.
+        </p>
+      </div>
+
+      
+      <div class="projects-grid">
+
+        
+        <div class="card project-card">
+          <div class="project-card-placeholder">🛒</div>
+          <div class="card-body">
+            <h5 class="card-title">E-Shop Prototip</h5>
+            <p class="card-text">
+              Responzivna stranica online prodavnice sa Bootstrap grid-om, karticama
+              proizvoda i jednostavnom navigacijom. Fokus na UX i mobilnom prikazu.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">Bootstrap</span>
+            </div>
+          </div>
+          
+        </div>
+
+    
+        <div class="card project-card">
+          <div class="project-card-placeholder">🎯</div>
+          <div class="card-body">
+            <h5 class="card-title">Task Manager – C#</h5>
+            <p class="card-text">
+              Konzolna aplikacija za upravljanje zadacima, pisana u C#-u.
+              Podržava dodavanje, brisanje i filtriranje zadataka po prioritetu.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">C#</span>
+              <span class="project-tag">.NET</span>
+              <span class="project-tag">OOP</span>
+            </div>
+          </div>
+          
+        </div>
+
+       
+        <div class="card project-card">
+          <div class="project-card-placeholder">🐍</div>
+          <div class="card-body">
+            <h5 class="card-title">Python Web Scraper</h5>
+            <p class="card-text">
+              Skripta za preuzimanje podataka sa javnih web sajtova korišćenjem
+              BeautifulSoup biblioteke. Eksportuje rezultate u CSV format.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">BeautifulSoup</span>
+              <span class="project-tag">CSV</span>
+            </div>
+          </div>
+          
+        </div>
+
+        <div class="card project-card">
+          <div class="project-card-placeholder">☕</div>
+          <div class="card-body">
+            <h5 class="card-title">Java Student Baza</h5>
+            <p class="card-text">
+              Desktop aplikacija u Javi za vođenje evidencije studenata i ocena.
+              Koristi ArrayList kolekcije i OOP principe encapsulacije.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Java</span>
+              <span class="project-tag">OOP</span>
+              <span class="project-tag">Swing</span>
+            </div>
+          </div>
+        
+        </div>
+
+        <div class="card project-card">
+          <div class="project-card-placeholder">🌐</div>
+          <div class="card-body">
+            <h5 class="card-title">Portfolio Sajt v1</h5>
+            <p class="card-text">
+              Prva verzija personalnog portfolio sajta. Ručno pisani HTML i CSS,
+              bez frameworka. Dobar temelj za razumevanje osnova web razvoja.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">HTML</span>
+              <span class="project-tag">CSS</span>
+              <span class="project-tag">Responsive</span>
+            </div>
+          </div>
+          
+        </div>
+
+       
+        <div class="card project-card">
+          <div class="project-card-placeholder">⚙️</div>
+          <div class="card-body">
+            <h5 class="card-title">C – Kalkulator Matrica</h5>
+            <p class="card-text">
+              Konzolni kalkulator u C-u za rad sa matricama. Sabiranja, množenja i
+              transponovanje. Vežba pokazivača i dinamičke alokacije memorije.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">C</span>
+              <span class="project-tag">Algoritmi</span>
+              <span class="project-tag">Memorija</span>
+            </div>
+          </div>
+        
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <section id="contact">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label">Kontakt</span>
+        <h2 class="section-title">Stupimo u kontakt</h2>
+        <p class="section-subtitle mx-auto">
+          Imate projekat, pitanje ili predlog za saradnju? Slobodno mi pišite.
+        </p>
+      </div>
+
+     
+      <div class="contact-wrapper">
+
+        <div class="contact-info">
+          <p>
+            Uvek sam otvoren za nove mogućnosti, razgovor o tehničkim temama ili
+            jednostavno za dobar razgovor o webu i tehnologiji.
+          </p>
+
+          <div class="contact-items">
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="bi bi-envelope-fill"></i>
+              </div>
+              <div class="contact-item-text">
+                <strong>Email</strong>
+                <a href="mailto:ognjen.pejic.76.25@ict.edu.rs">ognjen.pejic.76.25@ict.edu.rs</a>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="bi bi-geo-alt-fill" ></i>
+              </div>
+              <div class="contact-item-text">
+                <strong>Lokacija</strong>
+                <span>Beograd, Srbija</span>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">
+                <i class="bi bi-github" ></i>
+              </div>
+              <div class="contact-item-text">
+                <strong>GitHub</strong>
+                <a href="https://github.com/OgnjenPejic" target="_blank" rel="noopener">github.com/OgnjenPejic</a>
+              </div>
+            </div>
+
+          
+
+          </div>
+
+          <div class="social-row">
+            <a href="#" class="social-btn" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+            <a href="mailto:ognjen.pejic.76.25@ict.edu.rs" class="social-btn" aria-label="Email">
+              <i class="bi bi-envelope-fill"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName" class="form-label">Ime i prezime</label>
+              <input
+                type="text"
+                class="form-control"
+                id="contactName"
+                placeholder="Marko Marković"
+              />
+            </div>
+            <div class="form-group">
+              <label for="contactEmail" class="form-label">Email adresa</label>
+              <input
+                type="email"
+                class="form-control"
+                id="contactEmail"
+                placeholder="marko@example.com"
+              />
+            </div>
+          </div>
+
+          <div class="form-group-full">
+            <label for="contactSubject" class="form-label">Tema poruke</label>
+            <input
+              type="text"
+              class="form-control"
+              id="contactSubject"
+              placeholder="Saradnja / Pitanje / Projekat..."
+            />
+          </div>
+
+          <div class="form-group-full">
+            <label for="contactMessage" class="form-label">Poruka</label>
+            <textarea
+              class="form-control"
+              id="contactMessage"
+              rows="5"
+              placeholder="Opišite vaš projekat ili postavite pitanje..."
+            ></textarea>
+          </div>
+
+          <button type="button" class="btn-submit">
+            <i class="bi bi-send me-2"></i>Pošalji poruku
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-inner">
+
+        
+        <div class="footer-brand">
+          Ognjen<span>Pejić</span>
+        </div>
+
+        <p class="footer-copy">
+          &copy; 2025 Ognjen Pejić. Izrađeno za Web Dizajn 2 – ICT College.
+        </p>
+
+        <div class="footer-links">
+          <a href="#hero">Početna</a>
+          <span class="divider-dot"></span>
+          <a href="#about">O meni</a>
+          <span class="divider-dot"></span>
+          <a href="#projects">Projekti</a>
+          <span class="divider-dot"></span>
+          <a
+            href="assets/img/kriterijumi (1).pdf"
+            target="_blank"
+            rel="noopener"
+            class="pdf-link"
+          >
+            <i class="bi bi-file-earmark-pdf-fill"></i>
+             (PDF)
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc4s9bIOgUxi8T/jzmAdT5CVjlRqG0+ySmRQFHCGfFVn"
+    crossorigin="anonymous"
+  ></script>
+
+
+
+</body>
+</html>
